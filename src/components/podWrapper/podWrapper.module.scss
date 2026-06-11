@@ -1,0 +1,37 @@
+.pod_wrapper {
+  width: 100%;
+  padding: 1rem;
+
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+
+    .filters {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex: 1;
+      min-width: 0;
+
+      .search {
+        width: 250px;
+        padding: 10px 14px;
+        border: 1px solid #dcdcdc;
+        border-radius: 6px;
+        background: white;
+
+        &::placeholder {
+          color: #999;
+        }
+        &:hover {
+          border-color: #1677ff;
+        }
+        &:focus {
+          border-color: #1677ff;
+        }
+      }
+    }
+  }
+}

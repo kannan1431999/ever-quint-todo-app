@@ -1,0 +1,25 @@
+.column {
+  border-radius: 10px;
+  padding: 20px;
+  min-width: 300px;
+}
+
+.todo {
+  background-color: #e5f3fc !important;
+}
+
+.inprogress {
+  background-color: #f8f1e6 !important;
+}
+
+.done {
+  background-color: #ddf8ea !important;
+}
+
+.taskList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  height: 80vh;
+  overflow-y: auto;
+}

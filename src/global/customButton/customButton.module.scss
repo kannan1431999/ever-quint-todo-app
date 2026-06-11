@@ -1,0 +1,58 @@
+.button {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+}
+
+.primary {
+  background: #1677ff;
+  color: white;
+  &:hover {
+    background: #0958d9;
+  }
+}
+
+.secondary {
+  background: #f3f4f6;
+  color: #1f2937;
+
+  &:hover {
+    background: #e5e7eb;
+  }
+}
+
+.destructive {
+  background: #dc2626;
+  color: white;
+
+  &:hover {
+    background: #b91c1c;
+  }
+}
+
+.sm {
+  padding: 8px 14px;
+  font-size: 12px;
+}
+
+.md {
+  padding: 10px 18px;
+  font-size: 14px;
+}
+
+.lg {
+  padding: 14px 24px;
+  font-size: 16px;
+}
+
+.fullWidth {
+  width: 100%;
+}

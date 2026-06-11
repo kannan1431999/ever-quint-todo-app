@@ -1,0 +1,14 @@
+.wrapper {
+  display: flex;
+  flex-direction: row;
+  height: 95vh;
+  overflow: hidden;
+  padding: 1rem 1.5rem;
+
+  .sidebar {
+    width: 20%;
+  }
+  .bodyContent {
+    width: 80%;
+  }
+}

@@ -1,0 +1,67 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px;
+
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+
+  &:focus-within {
+    border-color: #1677ff;
+    box-shadow: #1677ff;
+  }
+}
+
+.input {
+  flex: 1;
+  min-width: 120px;
+
+  border: none;
+  outline: none;
+
+  font-size: 14px;
+}
+
+.chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 6px 10px;
+
+  background: #e8f0ff;
+  border-radius: 20px;
+
+  font-size: 13px;
+
+  button {
+    border: none;
+    background: transparent;
+
+    cursor: pointer;
+    font-size: 16px;
+
+    color: #666;
+  }
+}
+
+.error {
+  color: #dc2626;
+  font-size: 12px;
+}
+
+.errorInput {
+  border-color: #dc2626;
+}
